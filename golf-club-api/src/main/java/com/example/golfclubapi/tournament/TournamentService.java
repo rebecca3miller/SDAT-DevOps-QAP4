@@ -15,6 +15,8 @@ public class TournamentService {
 
     @Autowired
     private MemberRepository memberRepository;
+
+    @Autowired 
     private TournamentRepository tournamentRepository;
 
     public String saveTournament(Tournament tournament) {
