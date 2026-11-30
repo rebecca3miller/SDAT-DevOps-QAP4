@@ -42,6 +42,10 @@ public class Tournament {
         this.cashPrizeMoney = cashPrizeMoney;
     }
 
+    public Tournament() {
+        
+    }
+
     public Long getTournamentId() {
         return tournamentId;
     }
