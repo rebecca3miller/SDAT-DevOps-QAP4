@@ -28,6 +28,10 @@ public class MemberService {
         return memberRepository.findMemberByMemberName(memberName);
     }
 
+    public Iterable<Member> findByMembershipType(String membershipType) {
+        return memberRepository.findMemberByMembershipType(membershipType);
+    }
+
     public Iterable<Member> findByPhone(String memberPhone) {
         return memberRepository.findMemberByMemberPhone(memberPhone);
     }
