@@ -184,3 +184,81 @@ The biggest thing I learned was the difference between running an application lo
 ## Project Status
 
 The Golf Club API is working locally, through Docker and through the deployed Render web service. The main member and tournament functionality was tested using Postman.
+
+## Screenshots
+
+Below are screenshots showing the main features of the project working.
+
+### Member API Testing
+
+#### Retrieve All Members
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/7aaf9211-fbea-43b8-92ba-1d39a6dae310" />
+
+
+#### Search Member by Name
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/04e7f302-e4d9-4bdd-be4e-960a38b065cc" />
+
+
+#### Search Member by Membership Type
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/b7910bfa-0cb8-49a2-b225-049fa8ce8129" />
+
+
+#### Search Member by Phone Number
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/654dfb2b-7917-4d0f-a2dc-fb4a7d9d3c85" />
+
+
+### Tournament API Testing
+
+#### Retrieve Tournaments
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/391ad50d-7fa6-448a-b773-7691414aa39c" />
+
+
+#### Search Tournament by Start Date
+
+<img width="5712" height="4284" alt="image" src="https://github.com/user-attachments/assets/aac3d6bb-cf30-44b7-9d8c-60cc0e97e10d" />
+
+
+#### Search Tournament by Location
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/51f36f2e-7c56-48cc-9b1b-204daea9b2d4" />
+
+
+#### Register Member to Tournament
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/c41e8da8-2bb9-43fc-9d04-194dfcfba63c" />
+
+
+### Docker
+
+#### Application Running in Docker
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/fef85710-55f6-4512-846b-ccfb8463da7c" />
+
+
+### Render Deployment
+
+#### PostgreSQL Database
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/a4d8dad2-d53f-4379-a9cc-c052c91ca040" />
+
+
+#### Successful API Deployment
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/6cb9271d-ec1d-4065-b9b9-0456a6a9fc20" />
+
+
+#### Live API Testing
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/269b4d48-f71e-4835-bbf5-bc298bdb80be" />
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/3e70b1c0-a00a-4847-a4b5-ca9d7f39f284" />
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/08f65517-4a33-464d-a9be-60afe95b4b78" />
+
+<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/7e37beb0-1b7b-42b8-83c2-ad17fe9265ea" />
+
