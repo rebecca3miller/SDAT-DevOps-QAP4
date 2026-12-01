@@ -1,0 +1,9 @@
+services:
+  golf-club-api:
+    image: golf-club-api:latest
+    ports:
+      - "8080:8000"
+    environment:
+      - DB_URL=jdbc:postgresql://host.docker.internal:5432/golfclub
+      - DB_USERNAME=postgres
+      - DB_PASSWORD=${DB_PASSWORD}
